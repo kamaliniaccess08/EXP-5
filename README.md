@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 5 – ZENER DIODE AS VOLTAGE REGULATOR
 
-| **Name:** | | **Reg. No.:** | |
+| **Name: KAMALINI V | | **Reg. No.:26009701 | |
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:03/12/2026| | **Batch / Section: 26ODJ108 | |
 
 ---
 
@@ -123,13 +123,13 @@ Build the Zener regulator circuit in Proteus using the 1N4735A, the series resis
 
 ### A. Line regulation (Vin vs Vo)
 
-*[ Paste / draw the line regulation graph here ]*
+![image alt](https://github.com/kamaliniaccess08/EXP-5/blob/aef79c7fe7c902e114def4056b23ff2983c91951/5.5.png)
 
 **Figure 5:** Line regulation characteristics
 
 ### B. Load regulation (RL vs Vo)
 
-*[ Paste / draw the load regulation graph here ]*
+![image alt](https://github.com/kamaliniaccess08/EXP-5/blob/aef79c7fe7c902e114def4056b23ff2983c91951/5.6.png)
 
 **Figure 6:** Load regulation characteristics
 
